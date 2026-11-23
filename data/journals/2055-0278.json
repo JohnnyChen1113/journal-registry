@@ -1,14 +1,14 @@
 {
-  "issn_l": "2055-026X",
+  "issn_l": "2055-0278",
   "issn": [
-    "2055-026X",
-    "2055-0278"
+    "2055-0278",
+    "2055-026X"
   ],
   "name": "Nature Plants",
   "publisher": "Nature Portfolio",
   "homepage": "https://www.nature.com/nplants/",
   "openalex_source_id": "S2764671299",
-  "works_per_year": 289,
+  "works_per_year": 293,
   "oa_status": "closed",
   "domain": "core-bio",
   "field_tags": [
@@ -19,8 +19,8 @@
   "rss": {
     "url": "https://www.nature.com/nplants.rss",
     "status": "live",
-    "last_item_date": "2026-11-09",
-    "last_checked": "2026-11-09"
+    "last_item_date": "2026-11-23",
+    "last_checked": "2026-11-23"
   },
   "backends": [
     "rss",
@@ -32,6 +32,6 @@
     "by": "seed",
     "verified_at": null
   },
-  "added_at": "2026-11-09",
-  "updated_at": "2026-11-09"
+  "added_at": "2026-11-23",
+  "updated_at": "2026-11-23"
 }
