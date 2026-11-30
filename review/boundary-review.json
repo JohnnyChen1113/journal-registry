@@ -2507,5 +2507,24 @@
     ],
     "status": "pending",
     "discovered_at": "2026-11-02"
+  },
+  {
+    "issn_l": "3065-5374",
+    "issn": [
+      "3065-5374"
+    ],
+    "name": "Journal of Visualized Experiments",
+    "publisher": null,
+    "homepage": null,
+    "openalex_source_id": "S7407064559",
+    "works_per_year": 683,
+    "oa_status": "closed",
+    "suggested_field_tags": [
+      "neuroscience and neuropharmacology research",
+      "neurogenesis and neuroplasticity mechanisms",
+      "neuroscience and neural engineering"
+    ],
+    "status": "pending",
+    "discovered_at": "2026-11-30"
   }
 ]

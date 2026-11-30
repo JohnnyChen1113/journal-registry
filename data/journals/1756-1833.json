@@ -1,13 +1,14 @@
 {
-  "issn_l": "0959-8138",
+  "issn_l": "1756-1833",
   "issn": [
+    "1756-1833",
     "0959-8138"
   ],
   "name": "The BMJ",
   "publisher": "BMJ",
-  "homepage": "http://www.bmj.com/thebmj",
-  "openalex_source_id": "S192814187",
-  "works_per_year": 0,
+  "homepage": "https://www.bmj.com/thebmj",
+  "openalex_source_id": "S4393917726",
+  "works_per_year": 2867,
   "oa_status": "closed",
   "domain": "medicine",
   "field_tags": [
@@ -19,7 +20,7 @@
     "url": null,
     "status": "none",
     "last_item_date": null,
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   "backends": [
     "crossref",
@@ -30,6 +31,6 @@
     "by": "seed",
     "verified_at": null
   },
-  "added_at": "2026-11-23",
-  "updated_at": "2026-11-23"
+  "added_at": "2026-11-30",
+  "updated_at": "2026-11-30"
 }

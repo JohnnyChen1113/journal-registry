@@ -9,7 +9,7 @@
   "publisher": "Oxford University Press",
   "homepage": "http://nar.oxfordjournals.org/",
   "openalex_source_id": "S134668137",
-  "works_per_year": 1368,
+  "works_per_year": 1381,
   "oa_status": "oa",
   "domain": "core-bio",
   "field_tags": [
@@ -21,7 +21,7 @@
     "url": null,
     "status": "none",
     "last_item_date": null,
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-11-30"
   },
   "backends": [
     "crossref",
@@ -32,6 +32,6 @@
     "by": "seed",
     "verified_at": null
   },
-  "added_at": "2026-11-23",
-  "updated_at": "2026-11-23"
+  "added_at": "2026-11-30",
+  "updated_at": "2026-11-30"
 }
