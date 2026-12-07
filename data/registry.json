@@ -9,7 +9,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "https://www.nature.com/nature/",
     "openalex_source_id": "S137773608",
-    "works_per_year": 4376,
+    "works_per_year": 4408,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -21,8 +21,8 @@
     "rss": {
       "url": "https://www.nature.com/nature.rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -34,8 +34,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0036-8075",
@@ -48,7 +48,7 @@
     "publisher": "American Association for the Advancement of Science",
     "homepage": "http://www.sciencemag.org/",
     "openalex_source_id": "S3880285",
-    "works_per_year": 2001,
+    "works_per_year": 2015,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -58,8 +58,8 @@
     "rss": {
       "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
       "status": "live",
-      "last_item_date": "2026-11-26",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-03",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -71,8 +71,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0092-8674",
@@ -84,7 +84,7 @@
     "publisher": "Cell Press",
     "homepage": "https://www.sciencedirect.com/journal/cell",
     "openalex_source_id": "S110447773",
-    "works_per_year": 543,
+    "works_per_year": 547,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -96,7 +96,7 @@
       "url": "https://www.cell.com/cell/current.rss",
       "status": "live",
       "last_item_date": "2026-11-25",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -108,8 +108,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1061-4036",
@@ -121,7 +121,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "https://www.nature.com/ng/",
     "openalex_source_id": "S137905309",
-    "works_per_year": 399,
+    "works_per_year": 403,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -132,8 +132,8 @@
     "rss": {
       "url": "https://www.nature.com/ng.rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -145,8 +145,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2397-334X",
@@ -157,7 +157,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "https://www.nature.com/natecolevol/",
     "openalex_source_id": "S2764884935",
-    "works_per_year": 325,
+    "works_per_year": 327,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -168,8 +168,8 @@
     "rss": {
       "url": "https://www.nature.com/natecolevol.rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -181,8 +181,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2666-979X",
@@ -204,7 +204,7 @@
       "url": "https://www.cell.com/cell-genomics/current.rss",
       "status": "live",
       "last_item_date": "2026-11-11",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -216,8 +216,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1088-9051",
@@ -229,7 +229,7 @@
     "publisher": "Cold Spring Harbor Laboratory Press",
     "homepage": "http://genome.cshlp.org/",
     "openalex_source_id": "S43092948",
-    "works_per_year": 206,
+    "works_per_year": 207,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -240,7 +240,7 @@
       "url": "https://genome.cshlp.org/rss/current.xml",
       "status": "dead",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -251,8 +251,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0960-9822",
@@ -264,7 +264,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.sciencedirect.com/journal/current-biology",
     "openalex_source_id": "S128425624",
-    "works_per_year": 891,
+    "works_per_year": 893,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -275,8 +275,8 @@
     "rss": {
       "url": "https://www.cell.com/current-biology/current.rss",
       "status": "live",
-      "last_item_date": "2026-11-16",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -288,8 +288,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0028-4793",
@@ -305,7 +305,7 @@
     "publisher": "Massachusetts Medical Society",
     "homepage": "http://www.nejm.org/",
     "openalex_source_id": "S62468778",
-    "works_per_year": 997,
+    "works_per_year": 1002,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -317,7 +317,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -328,8 +328,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0099-5355",
@@ -342,7 +342,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.sciencedirect.com/journal/the-lancet",
     "openalex_source_id": "S49861241",
-    "works_per_year": 1526,
+    "works_per_year": 1537,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -354,7 +354,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -365,8 +365,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0002-9955",
@@ -380,7 +380,7 @@
     "publisher": "American Medical Association",
     "homepage": "http://jama.ama-assn.org/",
     "openalex_source_id": "S172573765",
-    "works_per_year": 1826,
+    "works_per_year": 1841,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -392,7 +392,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -403,8 +403,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1078-8956",
@@ -417,7 +417,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "http://www.nature.com/nm/index.html",
     "openalex_source_id": "S203256638",
-    "works_per_year": 732,
+    "works_per_year": 737,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -428,8 +428,8 @@
     "rss": {
       "url": "https://www.nature.com/nm.rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -441,8 +441,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0027-8424",
@@ -454,7 +454,7 @@
     "publisher": "National Academy of Sciences",
     "homepage": "http://www.pnas.org/",
     "openalex_source_id": "S125754415",
-    "works_per_year": 4307,
+    "works_per_year": 4337,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -464,8 +464,8 @@
     "rss": {
       "url": "https://www.pnas.org/action/showFeed?type=etoc&feed=rss&jc=pnas",
       "status": "live",
-      "last_item_date": "2026-11-24",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-01",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -477,8 +477,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2050-084X",
@@ -489,7 +489,7 @@
     "publisher": "eLife Sciences Publications Ltd",
     "homepage": "http://elifesciences.org/",
     "openalex_source_id": "S1336409049",
-    "works_per_year": 16945,
+    "works_per_year": 17028,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -500,8 +500,8 @@
     "rss": {
       "url": "https://elifesciences.org/rss/recent.xml",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -513,8 +513,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2041-1723",
@@ -525,7 +525,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "http://www.nature.com/ncomms/index.html",
     "openalex_source_id": "S64187185",
-    "works_per_year": 11792,
+    "works_per_year": 11860,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -535,8 +535,8 @@
     "rss": {
       "url": "https://www.nature.com/ncomms.rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -548,8 +548,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2375-2548",
@@ -560,7 +560,7 @@
     "publisher": "American Association for the Advancement of Science",
     "homepage": "https://www.science.org/journal/sciadv",
     "openalex_source_id": "S2737427234",
-    "works_per_year": 2997,
+    "works_per_year": 3024,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -570,8 +570,8 @@
     "rss": {
       "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
       "status": "live",
-      "last_item_date": "2026-11-27",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-04",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -583,8 +583,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1465-6906",
@@ -598,7 +598,7 @@
     "publisher": "BioMed Central",
     "homepage": "https://genomebiology.biomedcentral.com/",
     "openalex_source_id": "S81160022",
-    "works_per_year": 409,
+    "works_per_year": 413,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -610,7 +610,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -621,8 +621,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0305-1048",
@@ -635,7 +635,7 @@
     "publisher": "Oxford University Press",
     "homepage": "http://nar.oxfordjournals.org/",
     "openalex_source_id": "S134668137",
-    "works_per_year": 1381,
+    "works_per_year": 1397,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -647,7 +647,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -658,8 +658,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0002-9297",
@@ -682,8 +682,8 @@
     "rss": {
       "url": "https://www.cell.com/ajhg/current.rss",
       "status": "live",
-      "last_item_date": "2026-11-05",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-03",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -695,8 +695,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1553-7390",
@@ -708,7 +708,7 @@
     "publisher": "Public Library of Science",
     "homepage": "http://www.plosgenetics.org/",
     "openalex_source_id": "S103870658",
-    "works_per_year": 342,
+    "works_per_year": 345,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -719,8 +719,8 @@
     "rss": {
       "url": "https://journals.plos.org/plosgenetics/feed/atom",
       "status": "live",
-      "last_item_date": "2026-11-25",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-04",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -732,8 +732,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2160-1836",
@@ -744,7 +744,7 @@
     "publisher": "Genetics Society of America",
     "homepage": "http://www.g3journal.org/",
     "openalex_source_id": "S109822313",
-    "works_per_year": 319,
+    "works_per_year": 321,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -756,7 +756,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -767,8 +767,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1471-0056",
@@ -793,7 +793,7 @@
       "url": "https://www.nature.com/nrg.rss",
       "status": "live",
       "last_item_date": "2026-11-17",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -805,8 +805,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1756-994X",
@@ -817,7 +817,7 @@
     "publisher": "BioMed Central",
     "homepage": "https://genomemedicine.biomedcentral.com/",
     "openalex_source_id": "S149201819",
-    "works_per_year": 187,
+    "works_per_year": 188,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -829,7 +829,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -840,8 +840,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0737-4038",
@@ -853,7 +853,7 @@
     "publisher": "Oxford University Press",
     "homepage": "http://mbe.oxfordjournals.org/",
     "openalex_source_id": "S57552105",
-    "works_per_year": 300,
+    "works_per_year": 303,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -865,7 +865,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -876,8 +876,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0962-1083",
@@ -889,7 +889,7 @@
     "publisher": "Wiley",
     "homepage": "http://www.wiley.com/bw/journal.asp?ref=0962-1083",
     "openalex_source_id": "S22454499",
-    "works_per_year": 442,
+    "works_per_year": 421,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -901,7 +901,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -912,8 +912,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1063-5157",
@@ -925,7 +925,7 @@
     "publisher": "Oxford University Press",
     "homepage": "http://sysbio.oxfordjournals.org/",
     "openalex_source_id": "S65478581",
-    "works_per_year": 85,
+    "works_per_year": 86,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -937,7 +937,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -948,8 +948,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0014-3820",
@@ -961,7 +961,7 @@
     "publisher": "Oxford University Press",
     "homepage": "https://academic.oup.com/evolut",
     "openalex_source_id": "S87560609",
-    "works_per_year": 222,
+    "works_per_year": 223,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -972,7 +972,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -983,8 +983,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0169-5347",
@@ -996,7 +996,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.sciencedirect.com/journal/trends-in-ecology-and-evolution",
     "openalex_source_id": "S79131028",
-    "works_per_year": 167,
+    "works_per_year": 169,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -1007,8 +1007,8 @@
     "rss": {
       "url": "https://www.cell.com/trends/ecology-evolution/current.rss",
       "status": "live",
-      "last_item_date": "2026-11-01",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-01",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -1020,8 +1020,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1759-6653",
@@ -1032,7 +1032,7 @@
     "publisher": "Oxford University Press",
     "homepage": "https://academic.oup.com/gbe",
     "openalex_source_id": "S10195028",
-    "works_per_year": 272,
+    "works_per_year": 276,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -1044,7 +1044,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -1055,8 +1055,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1097-2765",
@@ -1068,7 +1068,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.sciencedirect.com/journal/molecular-cell",
     "openalex_source_id": "S156208185",
-    "works_per_year": 386,
+    "works_per_year": 390,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -1079,8 +1079,8 @@
     "rss": {
       "url": "https://www.cell.com/molecular-cell/current.rss",
       "status": "live",
-      "last_item_date": "2026-11-19",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-03",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -1092,8 +1092,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1465-7392",
@@ -1105,7 +1105,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "http://www.nature.com/naturecellbiology",
     "openalex_source_id": "S151741590",
-    "works_per_year": 283,
+    "works_per_year": 285,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -1115,8 +1115,8 @@
     "rss": {
       "url": "https://www.nature.com/ncb.rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -1128,8 +1128,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1534-5807",
@@ -1141,7 +1141,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/developmental-cell",
     "openalex_source_id": "S83804233",
-    "works_per_year": 235,
+    "works_per_year": 236,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -1153,7 +1153,7 @@
       "url": "https://www.cell.com/developmental-cell/current.rss",
       "status": "live",
       "last_item_date": "2026-11-11",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -1165,8 +1165,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1545-9985",
@@ -1178,7 +1178,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "https://www.nature.com/nsmb/",
     "openalex_source_id": "S139253143",
-    "works_per_year": 256,
+    "works_per_year": 258,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -1189,8 +1189,8 @@
     "rss": {
       "url": "https://www.nature.com/nsmb.rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -1202,8 +1202,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0261-4189",
@@ -1215,7 +1215,7 @@
     "publisher": "Springer Nature",
     "homepage": "http://emboj.embopress.org/",
     "openalex_source_id": "S127916151",
-    "works_per_year": 321,
+    "works_per_year": 324,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -1227,7 +1227,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -1238,8 +1238,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2211-1247",
@@ -1251,7 +1251,7 @@
     "publisher": "Cell Press",
     "homepage": "https://www.sciencedirect.com/journal/cell-reports",
     "openalex_source_id": "S169236886",
-    "works_per_year": 1506,
+    "works_per_year": 1522,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -1262,8 +1262,8 @@
     "rss": {
       "url": "https://www.cell.com/cell-reports/current.rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-04",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -1275,8 +1275,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1544-9173",
@@ -1288,7 +1288,7 @@
     "publisher": "Public Library of Science",
     "homepage": "http://www.plosbiology.org/",
     "openalex_source_id": "S154343897",
-    "works_per_year": 527,
+    "works_per_year": 533,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -1299,8 +1299,8 @@
     "rss": {
       "url": "https://journals.plos.org/plosbiology/feed/atom",
       "status": "live",
-      "last_item_date": "2026-11-25",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-04",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -1312,8 +1312,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1471-0072",
@@ -1325,7 +1325,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "https://www.nature.com/nrm/",
     "openalex_source_id": "S196724125",
-    "works_per_year": 120,
+    "works_per_year": 121,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -1337,8 +1337,8 @@
     "rss": {
       "url": "https://www.nature.com/nrm.rss",
       "status": "live",
-      "last_item_date": "2026-11-26",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-02",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -1350,8 +1350,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1548-7091",
@@ -1363,7 +1363,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "https://www.nature.com/nmeth/",
     "openalex_source_id": "S127827428",
-    "works_per_year": 398,
+    "works_per_year": 409,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -1373,8 +1373,8 @@
     "rss": {
       "url": "https://www.nature.com/nmeth.rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -1386,8 +1386,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0733-222X",
@@ -1401,7 +1401,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "http://www.nature.com/nbt",
     "openalex_source_id": "S106963461",
-    "works_per_year": 445,
+    "works_per_year": 446,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -1412,8 +1412,8 @@
     "rss": {
       "url": "https://www.nature.com/nbt.rss",
       "status": "live",
-      "last_item_date": "2026-11-24",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-03",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -1425,8 +1425,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2405-4712",
@@ -1439,7 +1439,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/cell-systems",
     "openalex_source_id": "S2764739556",
-    "works_per_year": 125,
+    "works_per_year": 126,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -1451,7 +1451,7 @@
       "url": "https://www.cell.com/cell-systems/current.rss",
       "status": "live",
       "last_item_date": "2026-11-18",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -1463,8 +1463,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1367-4803",
@@ -1476,7 +1476,7 @@
     "publisher": "Oxford University Press",
     "homepage": "http://bioinformatics.oxfordjournals.org/",
     "openalex_source_id": "S52395412",
-    "works_per_year": 771,
+    "works_per_year": 785,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -1488,7 +1488,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -1499,8 +1499,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2399-3642",
@@ -1511,7 +1511,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "https://www.nature.com/commsbio/",
     "openalex_source_id": "S4210225776",
-    "works_per_year": 1878,
+    "works_per_year": 1890,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -1521,8 +1521,8 @@
     "rss": {
       "url": "https://www.nature.com/commsbio.rss",
       "status": "live",
-      "last_item_date": "2026-11-29",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -1534,8 +1534,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1756-1833",
@@ -1547,7 +1547,7 @@
     "publisher": "BMJ",
     "homepage": "https://www.bmj.com/thebmj",
     "openalex_source_id": "S4393917726",
-    "works_per_year": 2867,
+    "works_per_year": 2888,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -1559,7 +1559,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -1570,8 +1570,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0003-4819",
@@ -1583,7 +1583,7 @@
     "publisher": "American College of Physicians",
     "homepage": "http://www.annals.org/",
     "openalex_source_id": "S119722071",
-    "works_per_year": 631,
+    "works_per_year": 638,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -1595,7 +1595,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -1606,8 +1606,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1946-6234",
@@ -1619,7 +1619,7 @@
     "publisher": "American Association for the Advancement of Science",
     "homepage": "http://stm.sciencemag.org",
     "openalex_source_id": "S24207032",
-    "works_per_year": 325,
+    "works_per_year": 327,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -1630,8 +1630,8 @@
     "rss": {
       "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=stm",
       "status": "live",
-      "last_item_date": "2026-11-25",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-02",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -1643,8 +1643,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2666-3791",
@@ -1655,7 +1655,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/cell-reports-medicine",
     "openalex_source_id": "S4210207453",
-    "works_per_year": 460,
+    "works_per_year": 463,
     "oa_status": "oa",
     "domain": "medicine",
     "field_tags": [
@@ -1667,7 +1667,7 @@
       "url": "https://www.cell.com/cell-reports-medicine/current.rss",
       "status": "live",
       "last_item_date": "2026-11-17",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -1679,8 +1679,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2666-6340",
@@ -1692,7 +1692,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.sciencedirect.com/journal/med/issues",
     "openalex_source_id": "S4210167770",
-    "works_per_year": 184,
+    "works_per_year": 185,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -1704,7 +1704,7 @@
       "url": "https://www.cell.com/med/current.rss",
       "status": "live",
       "last_item_date": "2026-11-13",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -1716,8 +1716,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1470-2045",
@@ -1729,7 +1729,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/the-lancet-oncology",
     "openalex_source_id": "S116900674",
-    "works_per_year": 458,
+    "works_per_year": 469,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -1741,7 +1741,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -1752,8 +1752,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1473-3099",
@@ -1765,7 +1765,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/the-lancet-infectious-diseases",
     "openalex_source_id": "S23772524",
-    "works_per_year": 488,
+    "works_per_year": 492,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -1777,7 +1777,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -1788,8 +1788,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2374-2437",
@@ -1801,7 +1801,7 @@
     "publisher": "American Medical Association",
     "homepage": "https://jamanetwork.com/journals/jamaoncology",
     "openalex_source_id": "S2756165422",
-    "works_per_year": 342,
+    "works_per_year": 343,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -1813,7 +1813,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -1824,8 +1824,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1535-6108",
@@ -1837,7 +1837,7 @@
     "publisher": "Cell Press",
     "homepage": "https://www.sciencedirect.com/journal/cancer-cell",
     "openalex_source_id": "S25671836",
-    "works_per_year": 202,
+    "works_per_year": 204,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -1849,7 +1849,7 @@
       "url": "https://www.cell.com/cancer-cell/current.rss",
       "status": "live",
       "last_item_date": "2026-11-09",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -1861,8 +1861,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0006-4971",
@@ -1874,7 +1874,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.sciencedirect.com/journal/blood",
     "openalex_source_id": "S200071133",
-    "works_per_year": 6264,
+    "works_per_year": 6270,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -1886,7 +1886,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -1897,8 +1897,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0009-7322",
@@ -1910,7 +1910,7 @@
     "publisher": "Lippincott Williams & Wilkins",
     "homepage": "http://circ.ahajournals.org/",
     "openalex_source_id": "S116251202",
-    "works_per_year": 5593,
+    "works_per_year": 5596,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -1922,7 +1922,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -1933,8 +1933,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2058-5276",
@@ -1956,7 +1956,7 @@
       "url": "https://www.nature.com/nmicrobiol.rss",
       "status": "live",
       "last_item_date": "2026-11-25",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -1968,8 +1968,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1529-2908",
@@ -1992,7 +1992,7 @@
       "url": "https://www.nature.com/ni.rss",
       "status": "live",
       "last_item_date": "2026-11-27",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2004,8 +2004,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1097-6256",
@@ -2017,7 +2017,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "http://www.nature.com/neuro/",
     "openalex_source_id": "S2298632",
-    "works_per_year": 330,
+    "works_per_year": 334,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2027,8 +2027,8 @@
     "rss": {
       "url": "https://www.nature.com/neuro.rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2040,8 +2040,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2055-0278",
@@ -2053,7 +2053,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "https://www.nature.com/nplants/",
     "openalex_source_id": "S2764671299",
-    "works_per_year": 297,
+    "works_per_year": 299,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2064,8 +2064,8 @@
     "rss": {
       "url": "https://www.nature.com/nplants.rss",
       "status": "live",
-      "last_item_date": "2026-11-27",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2077,8 +2077,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2522-5812",
@@ -2099,8 +2099,8 @@
     "rss": {
       "url": "https://www.nature.com/natmetab.rss",
       "status": "live",
-      "last_item_date": "2026-11-27",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2112,8 +2112,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1552-4450",
@@ -2125,7 +2125,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "https://www.nature.com/nchembio/",
     "openalex_source_id": "S51309854",
-    "works_per_year": 296,
+    "works_per_year": 299,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2136,8 +2136,8 @@
     "rss": {
       "url": "https://www.nature.com/nchembio.rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2149,8 +2149,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1750-2799",
@@ -2162,7 +2162,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "https://www.nature.com/nprot/",
     "openalex_source_id": "S109387254",
-    "works_per_year": 175,
+    "works_per_year": 176,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2172,8 +2172,8 @@
     "rss": {
       "url": "https://www.nature.com/nprot.rss",
       "status": "live",
-      "last_item_date": "2026-11-26",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-01",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2185,8 +2185,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2662-8465",
@@ -2197,7 +2197,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "https://www.nature.com/nataging/",
     "openalex_source_id": "S4210214063",
-    "works_per_year": 243,
+    "works_per_year": 244,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2207,8 +2207,8 @@
     "rss": {
       "url": "https://www.nature.com/nataging.rss",
       "status": "live",
-      "last_item_date": "2026-11-27",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2220,8 +2220,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1740-1526",
@@ -2233,7 +2233,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "https://www.nature.com/nrmicro/",
     "openalex_source_id": "S56802129",
-    "works_per_year": 130,
+    "works_per_year": 131,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2244,8 +2244,8 @@
     "rss": {
       "url": "https://www.nature.com/nrmicro.rss",
       "status": "live",
-      "last_item_date": "2026-11-27",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-01",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2257,8 +2257,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1474-1733",
@@ -2270,7 +2270,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "http://www.nature.com/nrmicro/index.html",
     "openalex_source_id": "S93373720",
-    "works_per_year": 131,
+    "works_per_year": 132,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2282,7 +2282,7 @@
       "url": "https://www.nature.com/nri.rss",
       "status": "live",
       "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2294,8 +2294,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1471-003X",
@@ -2307,7 +2307,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "http://www.nature.com/nrn/",
     "openalex_source_id": "S26843219",
-    "works_per_year": 110,
+    "works_per_year": 112,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2318,8 +2318,8 @@
     "rss": {
       "url": "https://www.nature.com/nrn.rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2331,8 +2331,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2662-1347",
@@ -2343,7 +2343,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "https://www.nature.com/natcancer/",
     "openalex_source_id": "S4210236562",
-    "works_per_year": 196,
+    "works_per_year": 198,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -2354,8 +2354,8 @@
     "rss": {
       "url": "https://www.nature.com/natcancer.rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2367,8 +2367,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1474-175X",
@@ -2380,7 +2380,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "http://www.nature.com/nrc/index.html",
     "openalex_source_id": "S160464432",
-    "works_per_year": 116,
+    "works_per_year": 118,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -2391,8 +2391,8 @@
     "rss": {
       "url": "https://www.nature.com/nrc.rss",
       "status": "live",
-      "last_item_date": "2026-11-27",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2404,8 +2404,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0896-6273",
@@ -2417,7 +2417,7 @@
     "publisher": "Cell Press",
     "homepage": "https://www.sciencedirect.com/journal/neuron",
     "openalex_source_id": "S45757444",
-    "works_per_year": 363,
+    "works_per_year": 366,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2428,7 +2428,7 @@
       "url": "https://www.cell.com/neuron/current.rss",
       "status": "live",
       "last_item_date": "2026-11-12",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2440,8 +2440,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1074-7613",
@@ -2453,7 +2453,7 @@
     "publisher": "Cell Press",
     "homepage": "https://www.sciencedirect.com/topics/immunology-and-microbiology/immunity",
     "openalex_source_id": "S199671312",
-    "works_per_year": 249,
+    "works_per_year": 250,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2464,7 +2464,7 @@
       "url": "https://www.cell.com/immunity/current.rss",
       "status": "live",
       "last_item_date": "2026-11-10",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2476,8 +2476,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1931-3128",
@@ -2489,7 +2489,7 @@
     "publisher": "Cell Press",
     "homepage": "https://www.sciencedirect.com/journal/cell-host-and-microbe",
     "openalex_source_id": "S207313999",
-    "works_per_year": 217,
+    "works_per_year": 218,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2501,7 +2501,7 @@
       "url": "https://www.cell.com/cell-host-microbe/current.rss",
       "status": "live",
       "last_item_date": "2026-11-11",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2513,8 +2513,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1875-9777",
@@ -2526,7 +2526,7 @@
     "publisher": "Elsevier BV",
     "homepage": "http://www.cell.com/cell-stem-cell/home",
     "openalex_source_id": "S128124174",
-    "works_per_year": 169,
+    "works_per_year": 172,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2537,8 +2537,8 @@
     "rss": {
       "url": "https://www.cell.com/cell-stem-cell/current.rss",
       "status": "live",
-      "last_item_date": "2026-11-05",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-03",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2550,8 +2550,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1550-4131",
@@ -2563,7 +2563,7 @@
     "publisher": "Cell Press",
     "homepage": "https://www.sciencedirect.com/journal/cell-metabolism",
     "openalex_source_id": "S177533077",
-    "works_per_year": 212,
+    "works_per_year": 215,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2573,8 +2573,8 @@
     "rss": {
       "url": "https://www.cell.com/cell-metabolism/current.rss",
       "status": "live",
-      "last_item_date": "2026-11-03",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-01",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2586,8 +2586,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2451-9448",
@@ -2599,7 +2599,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.cell.com/cell-chemical-biology/home",
     "openalex_source_id": "S4210231961",
-    "works_per_year": 156,
+    "works_per_year": 157,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2610,7 +2610,7 @@
       "url": "https://www.cell.com/cell-chemical-biology/current.rss",
       "status": "live",
       "last_item_date": "2026-11-19",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2622,8 +2622,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0969-2126",
@@ -2635,7 +2635,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.sciencedirect.com/journal/structure",
     "openalex_source_id": "S7112016",
-    "works_per_year": 205,
+    "works_per_year": 208,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2645,8 +2645,8 @@
     "rss": {
       "url": "https://www.cell.com/structure/current.rss",
       "status": "live",
-      "last_item_date": "2026-11-05",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-03",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2658,8 +2658,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0006-3495",
@@ -2671,7 +2671,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.sciencedirect.com/journal/biophysical-journal",
     "openalex_source_id": "S98085912",
-    "works_per_year": 3022,
+    "works_per_year": 3026,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2681,8 +2681,8 @@
     "rss": {
       "url": "https://www.cell.com/biophysj/current.rss",
       "status": "live",
-      "last_item_date": "2026-10-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-11-18",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2694,8 +2694,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2667-2375",
@@ -2706,7 +2706,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/cell-reports-methods",
     "openalex_source_id": "S4210214705",
-    "works_per_year": 188,
+    "works_per_year": 190,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -2717,7 +2717,7 @@
       "url": "https://www.cell.com/cell-reports-methods/current.rss",
       "status": "live",
       "last_item_date": "2026-09-24",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2729,8 +2729,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1674-2052",
@@ -2743,7 +2743,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/molecular-plant",
     "openalex_source_id": "S150334665",
-    "works_per_year": 197,
+    "works_per_year": 198,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2753,8 +2753,8 @@
     "rss": {
       "url": "https://www.cell.com/molecular-plant/current.rss",
       "status": "live",
-      "last_item_date": "2026-10-01",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-11-19",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2766,8 +2766,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2589-0042",
@@ -2778,7 +2778,7 @@
     "publisher": "Cell Press",
     "homepage": "https://www.sciencedirect.com/journal/iscience",
     "openalex_source_id": "S2898358376",
-    "works_per_year": 3116,
+    "works_per_year": 3139,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -2788,8 +2788,8 @@
     "rss": {
       "url": "https://www.cell.com/iscience/current.rss",
       "status": "live",
-      "last_item_date": "2026-11-12",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2801,8 +2801,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2666-1667",
@@ -2813,7 +2813,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/star-protocols",
     "openalex_source_id": "S4210212477",
-    "works_per_year": 709,
+    "works_per_year": 716,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -2823,8 +2823,8 @@
     "rss": {
       "url": "https://www.cell.com/star-protocols/current.rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2836,8 +2836,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0168-9525",
@@ -2860,8 +2860,8 @@
     "rss": {
       "url": "https://www.cell.com/trends/genetics/current.rss",
       "status": "live",
-      "last_item_date": "2026-11-01",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-01",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2873,8 +2873,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0962-8924",
@@ -2886,7 +2886,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/trends-in-cell-biology",
     "openalex_source_id": "S118628157",
-    "works_per_year": 120,
+    "works_per_year": 121,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2897,8 +2897,8 @@
     "rss": {
       "url": "https://www.cell.com/trends/cell-biology/current.rss",
       "status": "live",
-      "last_item_date": "2026-11-01",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-01",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2910,8 +2910,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0966-842X",
@@ -2923,7 +2923,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/trends-in-microbiology",
     "openalex_source_id": "S587692",
-    "works_per_year": 175,
+    "works_per_year": 177,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2934,8 +2934,8 @@
     "rss": {
       "url": "https://www.cell.com/trends/microbiology/current.rss",
       "status": "live",
-      "last_item_date": "2026-11-01",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-01",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2947,8 +2947,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1471-4906",
@@ -2960,7 +2960,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/trends-in-immunology",
     "openalex_source_id": "S84926904",
-    "works_per_year": 141,
+    "works_per_year": 142,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -2972,7 +2972,7 @@
       "url": "https://www.cell.com/trends/immunology/current.rss",
       "status": "live",
       "last_item_date": "2026-11-03",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -2984,8 +2984,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0166-2236",
@@ -3009,7 +3009,7 @@
       "url": "https://www.cell.com/trends/neurosciences/current.rss",
       "status": "live",
       "last_item_date": "2026-11-01",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -3021,8 +3021,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0968-0004",
@@ -3034,7 +3034,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/trends-in-biochemical-sciences",
     "openalex_source_id": "S136233269",
-    "works_per_year": 148,
+    "works_per_year": 150,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -3045,8 +3045,8 @@
     "rss": {
       "url": "https://www.cell.com/trends/biochemical-sciences/current.rss",
       "status": "live",
-      "last_item_date": "2026-11-01",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-01",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -3058,8 +3058,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1360-1385",
@@ -3071,7 +3071,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.sciencedirect.com/journal/trends-in-plant-science",
     "openalex_source_id": "S201780205",
-    "works_per_year": 199,
+    "works_per_year": 202,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -3082,8 +3082,8 @@
     "rss": {
       "url": "https://www.cell.com/trends/plant-science/current.rss",
       "status": "live",
-      "last_item_date": "2026-11-01",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-01",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -3095,8 +3095,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1879-3096",
@@ -3109,7 +3109,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.sciencedirect.com/journal/trends-in-biotechnology",
     "openalex_source_id": "S147849156",
-    "works_per_year": 261,
+    "works_per_year": 264,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -3120,8 +3120,8 @@
     "rss": {
       "url": "https://www.cell.com/trends/biotechnology/current.rss",
       "status": "live",
-      "last_item_date": "2026-11-01",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-01",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -3133,8 +3133,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2405-8025",
@@ -3146,7 +3146,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.sciencedirect.com/journal/trends-in-cancer",
     "openalex_source_id": "S2765069123",
-    "works_per_year": 136,
+    "works_per_year": 137,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -3158,7 +3158,7 @@
       "url": "https://www.cell.com/trends/cancer/current.rss",
       "status": "live",
       "last_item_date": "2026-11-01",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -3170,8 +3170,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1040-4651",
@@ -3183,7 +3183,7 @@
     "publisher": "Oxford University Press",
     "homepage": "http://www.plantcell.org/",
     "openalex_source_id": "S48849333",
-    "works_per_year": 334,
+    "works_per_year": 336,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -3195,7 +3195,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3206,8 +3206,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0032-0889",
@@ -3219,7 +3219,7 @@
     "publisher": "Oxford University Press",
     "homepage": "http://www.plantphysiol.org/",
     "openalex_source_id": "S42294715",
-    "works_per_year": 750,
+    "works_per_year": 754,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -3231,7 +3231,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3242,8 +3242,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0960-7412",
@@ -3255,7 +3255,7 @@
     "publisher": "Wiley",
     "homepage": "https://onlinelibrary.wiley.com/journal/1365313X",
     "openalex_source_id": "S67862205",
-    "works_per_year": 663,
+    "works_per_year": 645,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -3267,7 +3267,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3278,8 +3278,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0028-646X",
@@ -3291,7 +3291,7 @@
     "publisher": "Wiley",
     "homepage": "https://nph.onlinelibrary.wiley.com/journal/14698137",
     "openalex_source_id": "S58631098",
-    "works_per_year": 943,
+    "works_per_year": 927,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -3303,7 +3303,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3314,8 +3314,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2590-3462",
@@ -3326,7 +3326,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.cell.com/plant-communications/home",
     "openalex_source_id": "S4210223803",
-    "works_per_year": 253,
+    "works_per_year": 257,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -3338,7 +3338,7 @@
       "url": "https://www.cell.com/plant-communications/current.rss",
       "status": "live",
       "last_item_date": "2026-10-19",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -3350,8 +3350,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0022-0957",
@@ -3363,7 +3363,7 @@
     "publisher": "Oxford University Press",
     "homepage": "http://jxb.oxfordjournals.org/",
     "openalex_source_id": "S32610980",
-    "works_per_year": 557,
+    "works_per_year": 563,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -3374,7 +3374,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3385,8 +3385,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1467-7644",
@@ -3398,7 +3398,7 @@
     "publisher": "Wiley",
     "homepage": "https://onlinelibrary.wiley.com/journal/14677652",
     "openalex_source_id": "S36510773",
-    "works_per_year": 395,
+    "works_per_year": 386,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -3410,7 +3410,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3421,8 +3421,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1369-5266",
@@ -3446,7 +3446,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3457,8 +3457,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1543-5008",
@@ -3470,7 +3470,7 @@
     "publisher": "Annual Reviews",
     "homepage": "http://www.annualreviews.org/journal/arplant",
     "openalex_source_id": "S176558078",
-    "works_per_year": 27,
+    "works_per_year": 26,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -3482,7 +3482,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3493,8 +3493,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0140-7791",
@@ -3506,7 +3506,7 @@
     "publisher": "Wiley",
     "homepage": "https://onlinelibrary.wiley.com/journal/13653040",
     "openalex_source_id": "S170036492",
-    "works_per_year": 670,
+    "works_per_year": 662,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -3518,7 +3518,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3529,8 +3529,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0032-0781",
@@ -3542,7 +3542,7 @@
     "publisher": "Oxford University Press",
     "homepage": "http://pcp.oxfordjournals.org",
     "openalex_source_id": "S110997964",
-    "works_per_year": 164,
+    "works_per_year": 165,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -3554,7 +3554,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3565,8 +3565,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0577-7496",
@@ -3579,7 +3579,7 @@
     "publisher": "Wiley",
     "homepage": "https://onlinelibrary.wiley.com/journal/17447909",
     "openalex_source_id": "S58990993",
-    "works_per_year": 299,
+    "works_per_year": 291,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -3590,7 +3590,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3601,8 +3601,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2052-7276",
@@ -3614,7 +3614,7 @@
     "publisher": "Oxford University Press",
     "homepage": "https://www.nature.com/hortres/",
     "openalex_source_id": "S2764753230",
-    "works_per_year": 411,
+    "works_per_year": 417,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -3626,7 +3626,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3637,8 +3637,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0305-7364",
@@ -3650,7 +3650,7 @@
     "publisher": "Oxford University Press",
     "homepage": "http://aob.oxfordjournals.org/",
     "openalex_source_id": "S2254258",
-    "works_per_year": 315,
+    "works_per_year": 317,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -3662,7 +3662,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3673,8 +3673,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1664-462X",
@@ -3685,7 +3685,7 @@
     "publisher": "Frontiers Media",
     "homepage": "http://journal.frontiersin.org/journal/plant-science",
     "openalex_source_id": "S2493613807",
-    "works_per_year": 3383,
+    "works_per_year": 3418,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -3695,8 +3695,8 @@
     "rss": {
       "url": "https://www.frontiersin.org/journals/plant-science/rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -3708,8 +3708,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1364-3703",
@@ -3721,7 +3721,7 @@
     "publisher": "Wiley",
     "homepage": "http://www.blackwellpublishing.com/journal.asp?ref=1464-6722&site=1",
     "openalex_source_id": "S207933444",
-    "works_per_year": 168,
+    "works_per_year": 157,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -3733,7 +3733,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3744,8 +3744,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0008-5472",
@@ -3757,7 +3757,7 @@
     "publisher": "American Association for Cancer Research",
     "homepage": "http://cancerres.aacrjournals.org/",
     "openalex_source_id": "S168522863",
-    "works_per_year": 9471,
+    "works_per_year": 9475,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -3769,7 +3769,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3780,8 +3780,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0732-183X",
@@ -3793,7 +3793,7 @@
     "publisher": "Lippincott Williams & Wilkins",
     "homepage": "http://www.jco.org/",
     "openalex_source_id": "S15137598",
-    "works_per_year": 8916,
+    "works_per_year": 8921,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -3805,7 +3805,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3816,8 +3816,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0021-9258",
@@ -3830,7 +3830,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.sciencedirect.com/journal/journal-of-biological-chemistry",
     "openalex_source_id": "S140251998",
-    "works_per_year": 2632,
+    "works_per_year": 2634,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -3842,7 +3842,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3853,8 +3853,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1664-3224",
@@ -3865,7 +3865,7 @@
     "publisher": "Frontiers Media",
     "homepage": "http://journal.frontiersin.org/journal/immunology",
     "openalex_source_id": "S2595292759",
-    "works_per_year": 7446,
+    "works_per_year": 7510,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -3875,8 +3875,8 @@
     "rss": {
       "url": "https://www.frontiersin.org/journals/immunology/rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -3888,8 +3888,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1471-2229",
@@ -3900,7 +3900,7 @@
     "publisher": "BioMed Central",
     "homepage": "https://link.springer.com/journal/12870",
     "openalex_source_id": "S6444338",
-    "works_per_year": 1879,
+    "works_per_year": 1895,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -3912,7 +3912,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3923,8 +3923,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1664-302X",
@@ -3935,7 +3935,7 @@
     "publisher": "Frontiers Media",
     "homepage": "http://www.frontiersin.org/microbiology",
     "openalex_source_id": "S2484704948",
-    "works_per_year": 3427,
+    "works_per_year": 3451,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -3945,8 +3945,8 @@
     "rss": {
       "url": "https://www.frontiersin.org/journals/microbiology/rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -3958,8 +3958,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2576-098X",
@@ -3970,7 +3970,7 @@
     "publisher": "American Society for Microbiology",
     "homepage": "http://MRA.asm.org",
     "openalex_source_id": "S4210232526",
-    "works_per_year": 934,
+    "works_per_year": 949,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -3982,7 +3982,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -3993,8 +3993,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1471-2164",
@@ -4005,7 +4005,7 @@
     "publisher": "BioMed Central",
     "homepage": "https://bmcgenomics.biomedcentral.com/",
     "openalex_source_id": "S28614077",
-    "works_per_year": 1224,
+    "works_per_year": 1231,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -4017,7 +4017,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4028,8 +4028,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0022-1767",
@@ -4041,7 +4041,7 @@
     "publisher": "Oxford University Press",
     "homepage": "https://academic.oup.com/jimmunol",
     "openalex_source_id": "S38008053",
-    "works_per_year": 2232,
+    "works_per_year": 2235,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -4052,7 +4052,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4063,8 +4063,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1467-5463",
@@ -4076,7 +4076,7 @@
     "publisher": "Oxford University Press",
     "homepage": "http://bib.oxfordjournals.org/",
     "openalex_source_id": "S91767247",
-    "works_per_year": 732,
+    "works_per_year": 739,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -4088,7 +4088,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4099,8 +4099,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0981-9428",
@@ -4112,7 +4112,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/plant-physiology-and-biochemistry",
     "openalex_source_id": "S115455909",
-    "works_per_year": 1131,
+    "works_per_year": 1142,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -4124,7 +4124,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4135,8 +4135,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1466-5026",
@@ -4148,7 +4148,7 @@
     "publisher": "Microbiology Society",
     "homepage": "http://ijs.sgmjournals.org/",
     "openalex_source_id": "S102181007",
-    "works_per_year": 383,
+    "works_per_year": 385,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -4160,7 +4160,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4171,8 +4171,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1078-0432",
@@ -4184,7 +4184,7 @@
     "publisher": "American Association for Cancer Research",
     "homepage": "http://clincancerres.aacrjournals.org/",
     "openalex_source_id": "S183149254",
-    "works_per_year": 2099,
+    "works_per_year": 2102,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -4196,7 +4196,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4207,8 +4207,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0167-6857",
@@ -4232,7 +4232,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4243,8 +4243,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2041-4889",
@@ -4255,7 +4255,7 @@
     "publisher": "Springer Nature",
     "homepage": "https://www.nature.com/cddis/",
     "openalex_source_id": "S185208586",
-    "works_per_year": 1013,
+    "works_per_year": 1020,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -4266,8 +4266,8 @@
     "rss": {
       "url": "https://www.nature.com/cddis.rss",
       "status": "live",
-      "last_item_date": "2026-11-28",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -4279,8 +4279,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1940-087X",
@@ -4292,7 +4292,7 @@
     "publisher": "MyJOVE",
     "homepage": "http://www.jove.com/",
     "openalex_source_id": "S199738284",
-    "works_per_year": 1736,
+    "works_per_year": 1748,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -4303,7 +4303,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4314,8 +4314,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2730-6011",
@@ -4326,7 +4326,7 @@
     "publisher": "Springer Nature",
     "homepage": "https://www.springer.com/journal/12672",
     "openalex_source_id": "S4210213696",
-    "works_per_year": 1776,
+    "works_per_year": 1787,
     "oa_status": "oa",
     "domain": "medicine",
     "field_tags": [
@@ -4338,7 +4338,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4349,8 +4349,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2234-943X",
@@ -4361,7 +4361,7 @@
     "publisher": "Frontiers Media",
     "homepage": "http://www.frontiersin.org/oncology",
     "openalex_source_id": "S2596394214",
-    "works_per_year": 4789,
+    "works_per_year": 4829,
     "oa_status": "oa",
     "domain": "medicine",
     "field_tags": [
@@ -4372,8 +4372,8 @@
     "rss": {
       "url": "https://www.frontiersin.org/journals/oncology/rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -4385,8 +4385,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0923-7534",
@@ -4398,7 +4398,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.sciencedirect.com/journal/annals-of-oncology",
     "openalex_source_id": "S41454044",
-    "works_per_year": 5225,
+    "works_per_year": 5228,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -4410,7 +4410,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4421,8 +4421,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0031-9317",
@@ -4434,7 +4434,7 @@
     "publisher": "Wiley",
     "homepage": "http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1399-3054",
     "openalex_source_id": "S185046733",
-    "works_per_year": 586,
+    "works_per_year": 584,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -4445,7 +4445,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4456,8 +4456,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1479-5876",
@@ -4468,7 +4468,7 @@
     "publisher": "BioMed Central",
     "homepage": "https://translational-medicine.biomedcentral.com/",
     "openalex_source_id": "S142026636",
-    "works_per_year": 1471,
+    "works_per_year": 1478,
     "oa_status": "oa",
     "domain": "medicine",
     "field_tags": [
@@ -4480,7 +4480,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4491,8 +4491,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0191-2917",
@@ -4504,7 +4504,7 @@
     "publisher": "American Phytopathological Society",
     "homepage": null,
     "openalex_source_id": "S135458494",
-    "works_per_year": 974,
+    "works_per_year": 982,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -4516,7 +4516,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4527,8 +4527,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0022-2836",
@@ -4540,7 +4540,7 @@
     "publisher": "Elsevier BV",
     "homepage": "http://www.elsevier.com/locate/issn/0022-2836",
     "openalex_source_id": "S46058472",
-    "works_per_year": 388,
+    "works_per_year": 389,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -4552,7 +4552,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4563,8 +4563,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0168-9452",
@@ -4576,7 +4576,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/plant-science",
     "openalex_source_id": "S167743172",
-    "works_per_year": 466,
+    "works_per_year": 469,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -4588,7 +4588,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4599,8 +4599,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0006-291X",
@@ -4612,7 +4612,7 @@
     "publisher": "Elsevier BV",
     "homepage": "http://www.elsevier.com/wps/find/journaldescription.cws_home/622790/description",
     "openalex_source_id": "S151589183",
-    "works_per_year": 1473,
+    "works_per_year": 1485,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -4624,7 +4624,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4635,8 +4635,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1553-734X",
@@ -4648,7 +4648,7 @@
     "publisher": "Public Library of Science",
     "homepage": "http://journals.plos.org/ploscompbiol/",
     "openalex_source_id": "S86033158",
-    "works_per_year": 851,
+    "works_per_year": 859,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -4660,7 +4660,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4671,8 +4671,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0301-4851",
@@ -4684,7 +4684,7 @@
     "publisher": "Springer Nature",
     "homepage": "https://www.springer.com/journal/11033",
     "openalex_source_id": "S197962172",
-    "works_per_year": 1403,
+    "works_per_year": 1417,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -4696,7 +4696,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4707,8 +4707,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0885-5765",
@@ -4720,7 +4720,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/physiological-and-molecular-plant-pathology",
     "openalex_source_id": "S54634327",
-    "works_per_year": 430,
+    "works_per_year": 433,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -4732,7 +4732,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4743,8 +4743,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2296-634X",
@@ -4755,7 +4755,7 @@
     "publisher": "Frontiers Media",
     "homepage": "http://www.frontiersin.org/cell_and_developmental_biology",
     "openalex_source_id": "S2596924766",
-    "works_per_year": 1242,
+    "works_per_year": 1256,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -4767,7 +4767,7 @@
       "url": "https://www.frontiersin.org/journals/amphibian-and-reptile-science/sections/comparative-development-regeneration-immunity/rss",
       "status": "live",
       "last_item_date": "2026-11-10",
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -4779,8 +4779,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0721-7714",
@@ -4792,7 +4792,7 @@
     "publisher": "Springer Science+Business Media",
     "homepage": "http://www.springer.com/life+sciences/cell+biology/journal/299",
     "openalex_source_id": "S196783408",
-    "works_per_year": 314,
+    "works_per_year": 317,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -4804,7 +4804,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4815,8 +4815,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2165-0497",
@@ -4827,7 +4827,7 @@
     "publisher": "American Society for Microbiology",
     "homepage": "https://journals.asm.org/journal/spectrum",
     "openalex_source_id": "S2764766708",
-    "works_per_year": 1510,
+    "works_per_year": 1523,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -4839,7 +4839,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4850,8 +4850,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2161-5063",
@@ -4862,7 +4862,7 @@
     "publisher": "American Chemical Society",
     "homepage": "http://pubs.acs.org/journal/asbcd6",
     "openalex_source_id": "S54167817",
-    "works_per_year": 430,
+    "works_per_year": 433,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -4874,7 +4874,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4885,8 +4885,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0343-8651",
@@ -4898,7 +4898,7 @@
     "publisher": "Springer Science+Business Media",
     "homepage": "https://link.springer.com/journal/284",
     "openalex_source_id": "S2248630",
-    "works_per_year": 547,
+    "works_per_year": 549,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -4909,7 +4909,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4920,8 +4920,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2059-7029",
@@ -4932,7 +4932,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/esmo-open",
     "openalex_source_id": "S4210217024",
-    "works_per_year": 1714,
+    "works_per_year": 1717,
     "oa_status": "oa",
     "domain": "medicine",
     "field_tags": [
@@ -4944,7 +4944,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4955,8 +4955,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2150-7511",
@@ -4968,7 +4968,7 @@
     "publisher": "American Society for Microbiology",
     "homepage": "https://journals.asm.org/journal/mbio",
     "openalex_source_id": "S4210201176",
-    "works_per_year": 741,
+    "works_per_year": 744,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -4979,7 +4979,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -4990,8 +4990,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1664-8021",
@@ -5002,7 +5002,7 @@
     "publisher": "Frontiers Media",
     "homepage": "http://journal.frontiersin.org/journal/genetics",
     "openalex_source_id": "S2597340651",
-    "works_per_year": 1009,
+    "works_per_year": 1014,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -5013,8 +5013,8 @@
     "rss": {
       "url": "https://www.frontiersin.org/journals/genetics/rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-07",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -5026,8 +5026,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2631-9268",
@@ -5038,7 +5038,7 @@
     "publisher": "Oxford University Press",
     "homepage": "https://academic.oup.com/nargab",
     "openalex_source_id": "S4210241000",
-    "works_per_year": 183,
+    "works_per_year": 185,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -5050,7 +5050,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -5061,8 +5061,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1471-2180",
@@ -5073,7 +5073,7 @@
     "publisher": "BioMed Central",
     "homepage": "https://bmcmicrobiol.biomedcentral.com",
     "openalex_source_id": "S128543880",
-    "works_per_year": 918,
+    "works_per_year": 926,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -5084,7 +5084,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -5095,8 +5095,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0892-6638",
@@ -5108,7 +5108,7 @@
     "publisher": "Wiley",
     "homepage": "http://www.fasebj.org/",
     "openalex_source_id": "S25293849",
-    "works_per_year": 1015,
+    "works_per_year": 1000,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -5120,7 +5120,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -5131,8 +5131,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1355-8382",
@@ -5144,7 +5144,7 @@
     "publisher": "Cold Spring Harbor Laboratory Press",
     "homepage": "http://rnajournal.cshlp.org/",
     "openalex_source_id": "S187657468",
-    "works_per_year": 133,
+    "works_per_year": 135,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -5156,7 +5156,7 @@
       "url": "http://rnajournal.cshlp.org/rss/current.xml",
       "status": "dead",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -5167,8 +5167,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1868-7075",
@@ -5180,7 +5180,7 @@
     "publisher": "BioMed Central",
     "homepage": "https://link.springer.com/journal/13148",
     "openalex_source_id": "S200416800",
-    "works_per_year": 221,
+    "works_per_year": 224,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -5192,7 +5192,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -5203,8 +5203,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0003-9012",
@@ -5217,7 +5217,7 @@
     "publisher": "Springer Science+Business Media",
     "homepage": "http://www.springer.com/biomed/virology/journal/705",
     "openalex_source_id": "S57491091",
-    "works_per_year": 277,
+    "works_per_year": 279,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -5229,7 +5229,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -5240,8 +5240,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1471-2105",
@@ -5252,7 +5252,7 @@
     "publisher": "BioMed Central",
     "homepage": "http://www.biomedcentral.com/bmcbioinformatics/",
     "openalex_source_id": "S19032547",
-    "works_per_year": 381,
+    "works_per_year": 384,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -5264,7 +5264,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -5275,8 +5275,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2397-768X",
@@ -5287,7 +5287,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "https://www.nature.com/npjprecisiononcology/",
     "openalex_source_id": "S4210211538",
-    "works_per_year": 425,
+    "works_per_year": 430,
     "oa_status": "oa",
     "domain": "medicine",
     "field_tags": [
@@ -5298,8 +5298,8 @@
     "rss": {
       "url": "https://www.nature.com/npjprecisiononcology.rss",
       "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-11-30"
+      "last_item_date": "2026-12-05",
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "rss",
@@ -5311,8 +5311,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1125-4653",
@@ -5324,7 +5324,7 @@
     "publisher": "Springer Science+Business Media",
     "homepage": "https://link.springer.com/journal/42161",
     "openalex_source_id": "S112652565",
-    "works_per_year": 264,
+    "works_per_year": 266,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -5336,7 +5336,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -5347,8 +5347,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "1465-3249",
@@ -5360,7 +5360,7 @@
     "publisher": "Elsevier BV",
     "homepage": "http://www.journals.elsevier.com/cytotherapy/",
     "openalex_source_id": "S36838616",
-    "works_per_year": 787,
+    "works_per_year": 788,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -5372,7 +5372,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -5383,8 +5383,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "2001-0370",
@@ -5395,7 +5395,7 @@
     "publisher": "American Association for the Advancement of Science",
     "homepage": "https://spj.science.org/journal/csbj",
     "openalex_source_id": "S2764539591",
-    "works_per_year": 456,
+    "works_per_year": 457,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -5407,7 +5407,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -5418,8 +5418,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   },
   {
     "issn_l": "0891-5849",
@@ -5431,7 +5431,7 @@
     "publisher": "Elsevier BV",
     "homepage": "http://www.journals.elsevier.com/free-radical-biology-and-medicine/#description",
     "openalex_source_id": "S128018148",
-    "works_per_year": 1126,
+    "works_per_year": 1130,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -5443,7 +5443,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-11-30"
+      "last_checked": "2026-12-07"
     },
     "backends": [
       "crossref",
@@ -5454,7 +5454,7 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "added_at": "2026-12-07",
+    "updated_at": "2026-12-07"
   }
 ]
