@@ -9,7 +9,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "https://www.nature.com/ni/",
     "openalex_source_id": "S41063453",
-    "works_per_year": 341,
+    "works_per_year": 342,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -18,12 +18,11 @@
     "tier": "top",
     "rss": {
       "url": "https://www.nature.com/ni.rss",
-      "status": "live",
-      "last_item_date": "2026-12-14",
-      "last_checked": "2026-12-14"
+      "status": "dead",
+      "last_item_date": null,
+      "last_checked": "2026-12-28"
     },
     "backends": [
-      "rss",
       "crossref",
       "openalex"
     ],
@@ -32,8 +31,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   },
   {
     "issn_l": "1474-1733",
@@ -55,12 +54,11 @@
     "tier": "top",
     "rss": {
       "url": "https://www.nature.com/nri.rss",
-      "status": "live",
-      "last_item_date": "2026-11-30",
-      "last_checked": "2026-12-14"
+      "status": "dead",
+      "last_item_date": null,
+      "last_checked": "2026-12-28"
     },
     "backends": [
-      "rss",
       "crossref",
       "openalex"
     ],
@@ -69,8 +67,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   },
   {
     "issn_l": "1074-7613",
@@ -93,7 +91,7 @@
       "url": "https://www.cell.com/immunity/current.rss",
       "status": "live",
       "last_item_date": "2026-12-08",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-28"
     },
     "backends": [
       "rss",
@@ -105,8 +103,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   },
   {
     "issn_l": "1471-4906",
@@ -118,7 +116,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/trends-in-immunology",
     "openalex_source_id": "S84926904",
-    "works_per_year": 143,
+    "works_per_year": 144,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -130,7 +128,7 @@
       "url": "https://www.cell.com/trends/immunology/current.rss",
       "status": "live",
       "last_item_date": "2026-12-01",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-28"
     },
     "backends": [
       "rss",
@@ -142,8 +140,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   },
   {
     "issn_l": "1664-3224",
@@ -154,7 +152,7 @@
     "publisher": "Frontiers Media",
     "homepage": "http://journal.frontiersin.org/journal/immunology",
     "openalex_source_id": "S2595292759",
-    "works_per_year": 7614,
+    "works_per_year": 7778,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -164,8 +162,8 @@
     "rss": {
       "url": "https://www.frontiersin.org/journals/immunology/rss",
       "status": "live",
-      "last_item_date": "2026-12-14",
-      "last_checked": "2026-12-14"
+      "last_item_date": "2026-12-28",
+      "last_checked": "2026-12-28"
     },
     "backends": [
       "rss",
@@ -177,8 +175,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   },
   {
     "issn_l": "0022-1767",
@@ -190,7 +188,7 @@
     "publisher": "Oxford University Press",
     "homepage": "https://academic.oup.com/jimmunol",
     "openalex_source_id": "S38008053",
-    "works_per_year": 2237,
+    "works_per_year": 2241,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -201,7 +199,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-28"
     },
     "backends": [
       "crossref",
@@ -212,7 +210,7 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   }
 ]

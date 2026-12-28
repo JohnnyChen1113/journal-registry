@@ -7,7 +7,7 @@
   "publisher": "Springer Nature",
   "homepage": "https://www.nature.com/cddis/",
   "openalex_source_id": "S185208586",
-  "works_per_year": 1033,
+  "works_per_year": 1042,
   "oa_status": "oa",
   "domain": "core-bio",
   "field_tags": [
@@ -17,12 +17,11 @@
   "tier": "specialist",
   "rss": {
     "url": "https://www.nature.com/cddis.rss",
-    "status": "live",
-    "last_item_date": "2026-12-14",
-    "last_checked": "2026-12-14"
+    "status": "dead",
+    "last_item_date": null,
+    "last_checked": "2026-12-28"
   },
   "backends": [
-    "rss",
     "crossref",
     "openalex"
   ],
@@ -31,6 +30,6 @@
     "by": "seed",
     "verified_at": null
   },
-  "added_at": "2026-12-14",
-  "updated_at": "2026-12-14"
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28"
 }

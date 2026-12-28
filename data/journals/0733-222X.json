@@ -10,7 +10,7 @@
   "publisher": "Nature Portfolio",
   "homepage": "http://www.nature.com/nbt",
   "openalex_source_id": "S106963461",
-  "works_per_year": 450,
+  "works_per_year": 451,
   "oa_status": "closed",
   "domain": "core-bio",
   "field_tags": [
@@ -20,12 +20,11 @@
   "tier": "top",
   "rss": {
     "url": "https://www.nature.com/nbt.rss",
-    "status": "live",
-    "last_item_date": "2026-12-14",
-    "last_checked": "2026-12-14"
+    "status": "dead",
+    "last_item_date": null,
+    "last_checked": "2026-12-28"
   },
   "backends": [
-    "rss",
     "crossref",
     "openalex"
   ],
@@ -34,6 +33,6 @@
     "by": "seed",
     "verified_at": null
   },
-  "added_at": "2026-12-14",
-  "updated_at": "2026-12-14"
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28"
 }

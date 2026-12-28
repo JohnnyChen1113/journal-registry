@@ -9,7 +9,7 @@
     "publisher": "Cell Press",
     "homepage": "https://www.sciencedirect.com/journal/cancer-cell",
     "openalex_source_id": "S25671836",
-    "works_per_year": 207,
+    "works_per_year": 209,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -21,7 +21,7 @@
       "url": "https://www.cell.com/cancer-cell/current.rss",
       "status": "live",
       "last_item_date": "2026-12-04",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-28"
     },
     "backends": [
       "rss",
@@ -33,8 +33,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   },
   {
     "issn_l": "2662-1347",
@@ -45,7 +45,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "https://www.nature.com/natcancer/",
     "openalex_source_id": "S4210236562",
-    "works_per_year": 203,
+    "works_per_year": 208,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -55,12 +55,11 @@
     "tier": "top",
     "rss": {
       "url": "https://www.nature.com/natcancer.rss",
-      "status": "live",
-      "last_item_date": "2026-12-14",
-      "last_checked": "2026-12-14"
+      "status": "dead",
+      "last_item_date": null,
+      "last_checked": "2026-12-28"
     },
     "backends": [
-      "rss",
       "crossref",
       "openalex"
     ],
@@ -69,8 +68,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   },
   {
     "issn_l": "0008-5472",
@@ -82,7 +81,7 @@
     "publisher": "American Association for Cancer Research",
     "homepage": "http://cancerres.aacrjournals.org/",
     "openalex_source_id": "S168522863",
-    "works_per_year": 9478,
+    "works_per_year": 9483,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -94,7 +93,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-28"
     },
     "backends": [
       "crossref",
@@ -105,8 +104,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   },
   {
     "issn_l": "2041-4889",
@@ -117,7 +116,7 @@
     "publisher": "Springer Nature",
     "homepage": "https://www.nature.com/cddis/",
     "openalex_source_id": "S185208586",
-    "works_per_year": 1033,
+    "works_per_year": 1042,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -127,12 +126,11 @@
     "tier": "specialist",
     "rss": {
       "url": "https://www.nature.com/cddis.rss",
-      "status": "live",
-      "last_item_date": "2026-12-14",
-      "last_checked": "2026-12-14"
+      "status": "dead",
+      "last_item_date": null,
+      "last_checked": "2026-12-28"
     },
     "backends": [
-      "rss",
       "crossref",
       "openalex"
     ],
@@ -141,8 +139,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   },
   {
     "issn_l": "2730-6011",
@@ -153,7 +151,7 @@
     "publisher": "Springer Nature",
     "homepage": "https://www.springer.com/journal/12672",
     "openalex_source_id": "S4210213696",
-    "works_per_year": 1802,
+    "works_per_year": 1824,
     "oa_status": "oa",
     "domain": "medicine",
     "field_tags": [
@@ -165,7 +163,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-28"
     },
     "backends": [
       "crossref",
@@ -176,8 +174,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   },
   {
     "issn_l": "2234-943X",
@@ -188,7 +186,7 @@
     "publisher": "Frontiers Media",
     "homepage": "http://www.frontiersin.org/oncology",
     "openalex_source_id": "S2596394214",
-    "works_per_year": 4886,
+    "works_per_year": 4994,
     "oa_status": "oa",
     "domain": "medicine",
     "field_tags": [
@@ -199,8 +197,8 @@
     "rss": {
       "url": "https://www.frontiersin.org/journals/oncology/rss",
       "status": "live",
-      "last_item_date": "2026-12-14",
-      "last_checked": "2026-12-14"
+      "last_item_date": "2026-12-28",
+      "last_checked": "2026-12-28"
     },
     "backends": [
       "rss",
@@ -212,7 +210,7 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   }
 ]

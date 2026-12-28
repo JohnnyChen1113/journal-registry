@@ -8,7 +8,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "https://www.nature.com/natmetab/",
     "openalex_source_id": "S4210232714",
-    "works_per_year": 245,
+    "works_per_year": 247,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -17,12 +17,11 @@
     "tier": "top",
     "rss": {
       "url": "https://www.nature.com/natmetab.rss",
-      "status": "live",
-      "last_item_date": "2026-12-10",
-      "last_checked": "2026-12-14"
+      "status": "dead",
+      "last_item_date": null,
+      "last_checked": "2026-12-28"
     },
     "backends": [
-      "rss",
       "crossref",
       "openalex"
     ],
@@ -31,8 +30,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   },
   {
     "issn_l": "1550-4131",
@@ -44,7 +43,7 @@
     "publisher": "Cell Press",
     "homepage": "https://www.sciencedirect.com/journal/cell-metabolism",
     "openalex_source_id": "S177533077",
-    "works_per_year": 221,
+    "works_per_year": 225,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -55,7 +54,7 @@
       "url": "https://www.cell.com/cell-metabolism/current.rss",
       "status": "live",
       "last_item_date": "2026-12-01",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-28"
     },
     "backends": [
       "rss",
@@ -67,7 +66,7 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   }
 ]

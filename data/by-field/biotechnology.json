@@ -11,7 +11,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "http://www.nature.com/nbt",
     "openalex_source_id": "S106963461",
-    "works_per_year": 450,
+    "works_per_year": 451,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -21,12 +21,11 @@
     "tier": "top",
     "rss": {
       "url": "https://www.nature.com/nbt.rss",
-      "status": "live",
-      "last_item_date": "2026-12-14",
-      "last_checked": "2026-12-14"
+      "status": "dead",
+      "last_item_date": null,
+      "last_checked": "2026-12-28"
     },
     "backends": [
-      "rss",
       "crossref",
       "openalex"
     ],
@@ -35,8 +34,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   },
   {
     "issn_l": "1879-3096",
@@ -49,7 +48,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.sciencedirect.com/journal/trends-in-biotechnology",
     "openalex_source_id": "S147849156",
-    "works_per_year": 264,
+    "works_per_year": 267,
     "oa_status": "closed",
     "domain": "core-bio",
     "field_tags": [
@@ -61,7 +60,7 @@
       "url": "https://www.cell.com/trends/biotechnology/current.rss",
       "status": "live",
       "last_item_date": "2026-12-01",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-28"
     },
     "backends": [
       "rss",
@@ -73,8 +72,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   },
   {
     "issn_l": "1467-7644",
@@ -86,7 +85,7 @@
     "publisher": "Wiley",
     "homepage": "https://onlinelibrary.wiley.com/journal/14677652",
     "openalex_source_id": "S36510773",
-    "works_per_year": 387,
+    "works_per_year": 391,
     "oa_status": "oa",
     "domain": "core-bio",
     "field_tags": [
@@ -98,7 +97,7 @@
       "url": null,
       "status": "none",
       "last_item_date": null,
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-28"
     },
     "backends": [
       "crossref",
@@ -109,7 +108,7 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   }
 ]

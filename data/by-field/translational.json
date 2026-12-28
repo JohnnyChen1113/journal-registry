@@ -10,7 +10,7 @@
     "publisher": "Nature Portfolio",
     "homepage": "http://www.nature.com/nm/index.html",
     "openalex_source_id": "S203256638",
-    "works_per_year": 741,
+    "works_per_year": 742,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -20,12 +20,11 @@
     "tier": "top",
     "rss": {
       "url": "https://www.nature.com/nm.rss",
-      "status": "live",
-      "last_item_date": "2026-12-12",
-      "last_checked": "2026-12-14"
+      "status": "dead",
+      "last_item_date": null,
+      "last_checked": "2026-12-28"
     },
     "backends": [
-      "rss",
       "crossref",
       "openalex"
     ],
@@ -34,8 +33,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   },
   {
     "issn_l": "1946-6234",
@@ -47,7 +46,7 @@
     "publisher": "American Association for the Advancement of Science",
     "homepage": "http://stm.sciencemag.org",
     "openalex_source_id": "S24207032",
-    "works_per_year": 328,
+    "works_per_year": 333,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -58,8 +57,8 @@
     "rss": {
       "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=stm",
       "status": "live",
-      "last_item_date": "2026-12-09",
-      "last_checked": "2026-12-14"
+      "last_item_date": "2026-12-23",
+      "last_checked": "2026-12-28"
     },
     "backends": [
       "rss",
@@ -71,8 +70,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   },
   {
     "issn_l": "2666-3791",
@@ -83,7 +82,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.journals.elsevier.com/cell-reports-medicine",
     "openalex_source_id": "S4210207453",
-    "works_per_year": 465,
+    "works_per_year": 468,
     "oa_status": "oa",
     "domain": "medicine",
     "field_tags": [
@@ -94,8 +93,8 @@
     "rss": {
       "url": "https://www.cell.com/cell-reports-medicine/current.rss",
       "status": "live",
-      "last_item_date": "2026-11-17",
-      "last_checked": "2026-12-14"
+      "last_item_date": "2026-12-10",
+      "last_checked": "2026-12-28"
     },
     "backends": [
       "rss",
@@ -107,8 +106,8 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   },
   {
     "issn_l": "2666-6340",
@@ -120,7 +119,7 @@
     "publisher": "Elsevier BV",
     "homepage": "https://www.sciencedirect.com/journal/med/issues",
     "openalex_source_id": "S4210167770",
-    "works_per_year": 185,
+    "works_per_year": 187,
     "oa_status": "closed",
     "domain": "medicine",
     "field_tags": [
@@ -132,7 +131,7 @@
       "url": "https://www.cell.com/med/current.rss",
       "status": "live",
       "last_item_date": "2026-12-11",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-28"
     },
     "backends": [
       "rss",
@@ -144,7 +143,7 @@
       "by": "seed",
       "verified_at": null
     },
-    "added_at": "2026-12-14",
-    "updated_at": "2026-12-14"
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28"
   }
 ]

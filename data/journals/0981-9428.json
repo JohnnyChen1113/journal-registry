@@ -8,8 +8,8 @@
   "publisher": "Elsevier BV",
   "homepage": "https://www.journals.elsevier.com/plant-physiology-and-biochemistry",
   "openalex_source_id": "S115455909",
-  "works_per_year": 1151,
-  "oa_status": "closed",
+  "works_per_year": 1165,
+  "oa_status": "oa",
   "domain": "core-bio",
   "field_tags": [
     "plant-biology",
@@ -20,7 +20,7 @@
     "url": null,
     "status": "none",
     "last_item_date": null,
-    "last_checked": "2026-12-14"
+    "last_checked": "2026-12-28"
   },
   "backends": [
     "crossref",
@@ -31,6 +31,6 @@
     "by": "seed",
     "verified_at": null
   },
-  "added_at": "2026-12-14",
-  "updated_at": "2026-12-14"
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28"
 }

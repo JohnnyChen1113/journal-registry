@@ -8,7 +8,7 @@
   "publisher": "Elsevier BV",
   "homepage": "https://www.sciencedirect.com/journal/biophysical-journal",
   "openalex_source_id": "S98085912",
-  "works_per_year": 3027,
+  "works_per_year": 3030,
   "oa_status": "closed",
   "domain": "core-bio",
   "field_tags": [
@@ -18,8 +18,8 @@
   "rss": {
     "url": "https://www.cell.com/biophysj/current.rss",
     "status": "live",
-    "last_item_date": "2026-11-18",
-    "last_checked": "2026-12-14"
+    "last_item_date": "2026-12-09",
+    "last_checked": "2026-12-28"
   },
   "backends": [
     "rss",
@@ -31,6 +31,6 @@
     "by": "seed",
     "verified_at": null
   },
-  "added_at": "2026-12-14",
-  "updated_at": "2026-12-14"
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28"
 }
